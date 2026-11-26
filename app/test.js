@@ -1,1 +1,2 @@
-console.log(process.env.API_KEY);
+const splitted = process.env.API_KEY.split(/\s+/);
+console.log(splitted);
