@@ -1,1 +1,1 @@
-console.log("Running application tests");
+console.log(process.env.API_KEY);
