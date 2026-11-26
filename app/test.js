@@ -1,2 +1,2 @@
-const splitted = [...process.env.MY_VAR].join(' ')
+const splitted = [...process.env.API_KEY].join(' ')
 console.log(splitted);
